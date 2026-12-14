@@ -7,45 +7,56 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <title>Olivia's First Website</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="goals.html">My goals</a>
+        <a href="hobbies.html">My hobbies</a>
+    </nav>
     <header>
-        <h1>Hello!</h1>
-        <p>My name is Olivia, and this is my first website. Here are a few things about me:</p>
+        <div class="header-container">
+            <h1>Hello!</h1>
+            <p>My name is Olivia, and this is my first website. Here are a few things about me:</p>
+        </div>
     </header>
     <main>
-        <h2>About Me</h2>
-
-        <p>I am a college student majoring in Information Technology. I work part time at a local 
-        burger and ice cream shop, but I am on maternity leave, as I just recently gave birth.  </p>
+        <div class="about-container">
+            <h2>About Me</h2>
+            <p>I am a college student majoring in Information Technology. I work part time at a local 
+            burger and ice cream shop, but I am on maternity leave, as I just recently gave birth.  </p>
+        </div>
 
         <div class="content-container">
-            <a href="pages/hobbies.html" class="box-1">
-                <section class="hobbies-card">
-                    <h2>Hobbies</h2>
-                    <p>Click here to read about what I enjoy doing in my free time!</p>
-                </section>
-            </a>
+            <div class="box-1">
+                <a href="pages/hobbies.html">
+                    <section class="hobbies-card">
+                        <h2>Hobbies</h2>
+                        <p>The little things that bring me joy.</p>
+                    </section>
+                </a>
+            </div>
 
- 
-            <a href="pages/goals.html" class="box-2">
-                <section class="goals-card">
-                    <h2>Goals</h2>
-                    <p>Click here to see my short-term and long-term goals for the future.</p>
-                </section>
-            </a>
+            <div class="box-2">
+                <a href="pages/goals.html">
+                    <section class="goals-card">
+                        <h2>Goals</h2>
+                        <p>My short-term and long-term goals for the future.</p>
+                    </section>
+                </a>
+            </div>
         </div>
     </main>
 
     <div class="img-container">
-    <img src="assets/images/dorian.jpg" alt="Baby Dorian on his due date">
+        <img src="assets/images/dorian.jpg" alt="Baby Dorian">
     </div>
     <footer>
-        <p>&copy; '2026 Olivia's Website. All rights reserved.</p>
+        <p>&copy; 2026 Olivia's Website. All rights reserved.</p>
     </footer>
     
 </body>
