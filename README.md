@@ -6,3 +6,5 @@ Added a hover effect to make certain parts of the website stand out
 Updated Flexbox and Media Queries
 Updated nav links in html
 Added new page for contact form
+Added DOM interaction and Form Validation
+

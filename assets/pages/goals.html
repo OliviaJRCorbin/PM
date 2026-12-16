@@ -10,15 +10,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <title>Olivia's First Website</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
-     <nav>
-        <a href="../index.html">Home</a>
-        <a href="goals.html">My goals</a>
-        <a href="hobbies.html">My hobbies</a>
-        <a href="contact.html">Contact</a>
+     <nav class="menu">
+        <button
+            type="button"
+            id="menu-toggle-btn"
+            class="menu-toggle"
+            aria-label="Toggle nav menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+        >
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+        </button>
+
+        <div id="nav-links" class="nav-links">
+            <a href="../../index.html">Home</a>
+            <a href="goals.html">My goals</a>
+            <a href="hobbies.html">My hobbies</a>
+            <a href="contact.html">Contact</a>
     </nav>
      <header>
          <div class="header-container">
